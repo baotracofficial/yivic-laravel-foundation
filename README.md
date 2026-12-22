@@ -16,3 +16,7 @@ Instead of rebuilding common setup and architectural patterns for every new Lara
 ## Status
 
 Work in progress — foundational modules and conventions are being added iteratively.
+
+## License
+
+MIT License © 2026 [Yivic](https://github.com/baotracofficial)
