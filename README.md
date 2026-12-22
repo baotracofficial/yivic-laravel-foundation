@@ -19,4 +19,4 @@ Work in progress — foundational modules and conventions are being added iterat
 
 ## License
 
-MIT License © 2026 [Yivic](https://github.com/baotracofficial)
+MIT License © 2026 [Trac Nguyen](https://github.com/baotracofficial)
