@@ -1,6 +1,6 @@
 # yivic-laravel-foundation
 
-A modular, optimized Laravel foundation built as a shared core for **Yivic** projects — helping launch and scale new websites faster, cleaner, and with less boilerplate.
+Yivic Laravel Foundation — A modular, scalable, and extensible foundation for building enterprise-grade web applications.
 
 ## Key Features
 
