@@ -1,0 +1,131 @@
+# ========================================
+# Environment and Secrets
+# ========================================
+
+.env
+.env.*
+!.env.example
+!.env.testing.example
+
+/auth.json
+/storage/*.key
+
+
+# ========================================
+# PHP and Composer
+# ========================================
+
+/vendor/
+/.phpunit.result.cache
+/.phpunit.cache/
+/.phpactor.json
+
+
+# ========================================
+# Node.js and Frontend
+# ========================================
+
+/node_modules/
+/public/build/
+/public/hot
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# ========================================
+# Laravel Cache and Storage
+# ========================================
+
+/bootstrap/cache/*.php
+/storage/logs/*.log
+/storage/framework/cache/data/
+/storage/framework/sessions/
+/storage/framework/views/
+/storage/framework/testing/
+
+/public/storage
+
+!/bootstrap/cache/.gitignore
+!/storage/framework/cache/data/.gitignore
+!/storage/framework/sessions/.gitignore
+!/storage/framework/views/.gitignore
+!/storage/framework/testing/.gitignore
+!/storage/logs/.gitignore
+
+
+# ========================================
+# Local Database Files
+# ========================================
+
+/database/*.sqlite
+/database/*.sqlite-journal
+/database/*.sqlite-wal
+/database/*.sqlite-shm
+
+
+# ========================================
+# Testing and Coverage
+# ========================================
+
+/coverage/
+/.phpunit-watcher.yml
+/.phpunit-watcher.yaml
+.phpunit.result.cache
+
+
+# ========================================
+# Local Development Configuration
+# ========================================
+
+/docker-compose.override.yml
+/docker-compose.override.yaml
+/compose.override.yml
+/compose.override.yaml
+
+/Vagrantfile.local
+/Homestead.json
+/Homestead.yaml
+/.vagrant/
+
+
+# ========================================
+# IDE and Editors
+# ========================================
+
+/.idea/
+/.vscode/
+/.fleet/
+/.zed/
+/.nova/
+
+*.iml
+*.swp
+*.swo
+*~
+
+
+# ========================================
+# Operating System Files
+# ========================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+
+# ========================================
+# Temporary Files
+# ========================================
+
+*.tmp
+*.temp
+*.bak
+*.log
+
+/tmp/
+/temp/
